@@ -1,0 +1,5 @@
+# INTERNAL COMBUSTION ENGINE# 
+In the United States, INTERNAL COMBUSTION ENGINE power over 250 million highway transportation vehicles due to their exceptional durability and drivability. [They can run on renewable or alternative fuels in addition to gasoline or diesel (e.g., natural gas, propane, biodiesel, or ethanol).](https://www.energy.gov/eere/vehicles/articles/internal-combustion-engine-basics#:~:text=In%20an%20internal%20combustion%20engine,cylinder%20and%20a%20moving%20piston.)
+Moreover, manufacturers can integrate them with plug-in hybrid electric systems to extend the range of hybrid electric vehicles or enhance fuel efficiency in hybrid electric powertrains.
+![A-Better-911-Engine-Singer-gear-patrol-1](https://github.com/Jobin1111/Cars-/assets/151721266/5d86fa34-de46-4ea7-b5c9-3fed36fac6a4)
+[INTERNAL COMBUSTION ENGINE ](http://jobzz.free.nf/internal-combustion-engine/)
